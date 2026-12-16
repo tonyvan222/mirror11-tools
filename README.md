@@ -16,3 +16,7 @@ Glass Panes changes from the same work went upstream as pull requests:
 [#45](https://github.com/git-nimrod/glass-panes/pull/45) (wide landscape panes).
 
 Reports from other Mirror 1.1 owners, working or not, are welcome as issues here.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
